@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2110366869765177472",
+    "created_at": "2026-10-15T03:27:21.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T04:27:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110573214003069092"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1935828166960177152",
+          "start": 0,
+          "username": "zouz0201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110573214003069092",
+    "in_reply_to_user_id": "1935828166960177152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110366869765177472",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zouz0201 我不行了…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2110366869765177472",
+        "created_at": "2026-10-15T03:27:21.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T04:27:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110573214003069092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1935828166960177152",
+              "start": 0,
+              "username": "zouz0201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110573214003069092",
+        "in_reply_to_user_id": "1935828166960177152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110366869765177472",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zouz0201 我不行了…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935828166960177152",
+        "conversation_id": "2110366869765177472",
+        "created_at": "2026-10-14T13:47:25.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:47:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110366869765177472"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110366869765177472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4117,
+          "like_count": 171,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "抖人看cult片：太清淡了，有没有更重口的？\n​抖人看到车祸跳楼：111有\n​抖人看到疤：啊啊啊啊啊我操你妈死妈婊子你要死是吧你怎么不打预警呀吓死我了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110573214003069092",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 156,
+          "like_count": 2404,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 803
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T22:33:12.000Z",
+        "description": "我想发什么发什么\n你上推特都能破防我还有啥好说的\n交友欢迎欢迎呀❍⩊❍",
+        "id": "1935828166960177152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110464518333862185",
+        "name": "枯花咲",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935828166960177152/1751162419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101106926759329792/YwUSDW0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 430,
+          "following_count": 97,
+          "like_count": 1245,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 355
+        },
+        "url": "",
+        "username": "zouz0201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

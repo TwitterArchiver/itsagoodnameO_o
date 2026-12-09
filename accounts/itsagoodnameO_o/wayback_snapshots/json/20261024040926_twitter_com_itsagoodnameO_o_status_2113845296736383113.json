@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2113845296736383113",
+    "created_at": "2026-10-24T04:09:26.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T05:09:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113845296736383113"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/leleluax/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/leleluax/status/2113474654786740394",
+          "start": 5,
+          "url": "https://t.co/11iHV8CQiB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113845296736383113",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113474654786740394",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑死我了 https://t.co/11iHV8CQiB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2113845296736383113",
+        "created_at": "2026-10-24T04:09:26.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T05:09:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113845296736383113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/leleluax/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/leleluax/status/2113474654786740394",
+              "start": 5,
+              "url": "https://t.co/11iHV8CQiB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113845296736383113",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113474654786740394",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑死我了 https://t.co/11iHV8CQiB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086283864079806464",
+        "conversation_id": "2113356152293745096",
+        "created_at": "2026-10-23T03:36:38.000Z",
+        "display_text_range": [
+          12,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:36:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113474654786740394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1583039796049739776",
+              "start": 0,
+              "username": "shouri6324"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113474654786740394",
+        "in_reply_to_user_id": "1583039796049739776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 120,
+          "impression_count": 340710,
+          "like_count": 9554,
+          "quote_count": 30,
+          "reply_count": 730,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113356152293745096",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shouri6324 你们土耳其人是怎么知道我的名字的！😨现在说抱歉还来得及吗😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113845296736383113",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 156,
+          "like_count": 2410,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 822
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T02:52:19.000Z",
+        "description": "HELLOヾ(๑╹ヮ╹๑)ﾉ”\n我的帖子仅仅针对土耳其泛突厥主义与土耳其极右翼，普通土耳其人民请自行屏蔽\n坚持中国共产党领导，拥护中国特色社会主义",
+        "id": "2086283864079806464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113823976955015173",
+        "name": "LeLe",
+        "pinned_tweet_id": "2112195581095682048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086283864079806464/1792382052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112030688690188288/czApUm23_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3614,
+          "following_count": 32,
+          "like_count": 342,
+          "listed_count": 9,
+          "media_count": 52,
+          "tweet_count": 298
+        },
+        "url": "",
+        "username": "LeLeluax",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-20T10:18:08.000Z",
+        "description": "来个不是汉人捐精的螨",
+        "id": "1583039796049739776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113844790861439358",
+        "name": "Shouri6324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583039796049739776/1792578453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1583039925829894144/O7Ga9P32_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 160,
+          "like_count": 2084,
+          "listed_count": 4,
+          "media_count": 121,
+          "tweet_count": 1657
+        },
+        "url": "",
+        "username": "shouri6324",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2123607540760186923",
+    "created_at": "2026-12-01T04:56:31.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T05:56:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127627883070054796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127627883070054796",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124092972275036623",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 我回来惹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2123607540760186923",
+        "created_at": "2026-12-01T04:56:31.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T05:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127627883070054796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127627883070054796",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124092972275036623",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 我回来惹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108201065019789312",
+        "conversation_id": "2123607540760186923",
+        "created_at": "2026-11-21T10:50:02.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:50:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124092972275036623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1653266334619402245",
+              "start": 0,
+              "username": "itsagoodnameO_o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124092972275036623",
+        "in_reply_to_user_id": "1653266334619402245",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123607540760186923",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@itsagoodnameO_o 宝宝。。。等你回来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127627883070054796",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 165,
+          "like_count": 2450,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 913
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2125421846086746392",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2121246704053948833",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1795524952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 758,
+          "following_count": 449,
+          "like_count": 3579,
+          "listed_count": 2,
+          "media_count": 52,
+          "tweet_count": 828
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

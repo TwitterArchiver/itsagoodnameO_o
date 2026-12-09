@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112068520091795456",
+        "3_2112068520079147008",
+        "3_2112068520091787264",
+        "3_2112068520091762688"
+      ]
+    },
+    "author_id": "1653266334619402245",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112068543089090815",
+    "created_at": "2026-10-19T06:29:15.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:29:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112068543089090815"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YugkZfqzsG",
+          "end": 23,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+          "media_key": "3_2112068520091795456",
+          "start": 0,
+          "url": "https://t.co/YugkZfqzsG"
+        },
+        {
+          "display_url": "pic.x.com/YugkZfqzsG",
+          "end": 23,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+          "media_key": "3_2112068520079147008",
+          "start": 0,
+          "url": "https://t.co/YugkZfqzsG"
+        },
+        {
+          "display_url": "pic.x.com/YugkZfqzsG",
+          "end": 23,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+          "media_key": "3_2112068520091787264",
+          "start": 0,
+          "url": "https://t.co/YugkZfqzsG"
+        },
+        {
+          "display_url": "pic.x.com/YugkZfqzsG",
+          "end": 23,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+          "media_key": "3_2112068520091762688",
+          "start": 0,
+          "url": "https://t.co/YugkZfqzsG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112068543089090815",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112068520091795456"
+      },
+      {
+        "media_key": "3_2112068520079147008"
+      },
+      {
+        "media_key": "3_2112068520091787264"
+      },
+      {
+        "media_key": "3_2112068520091762688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/YugkZfqzsG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2112068520091795456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-TIPlbQAABFUF.jpg",
+        "width": 768
+      },
+      {
+        "height": 768,
+        "media_key": "3_2112068520079147008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-TIPiaQAAPQBQ.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2112068520091787264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-TIPlbIAATJm8.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2112068520091762688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-TIPlawAAuC7y.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112068520091795456",
+            "3_2112068520079147008",
+            "3_2112068520091787264",
+            "3_2112068520091762688"
+          ]
+        },
+        "author_id": "1653266334619402245",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112068543089090815",
+        "created_at": "2026-10-19T06:29:15.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:29:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112068543089090815"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YugkZfqzsG",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+              "media_key": "3_2112068520091795456",
+              "start": 0,
+              "url": "https://t.co/YugkZfqzsG"
+            },
+            {
+              "display_url": "pic.x.com/YugkZfqzsG",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+              "media_key": "3_2112068520079147008",
+              "start": 0,
+              "url": "https://t.co/YugkZfqzsG"
+            },
+            {
+              "display_url": "pic.x.com/YugkZfqzsG",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+              "media_key": "3_2112068520091787264",
+              "start": 0,
+              "url": "https://t.co/YugkZfqzsG"
+            },
+            {
+              "display_url": "pic.x.com/YugkZfqzsG",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2112068543089090815/photo/1",
+              "media_key": "3_2112068520091762688",
+              "start": 0,
+              "url": "https://t.co/YugkZfqzsG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112068543089090815",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112068520091795456"
+          },
+          {
+            "media_key": "3_2112068520079147008"
+          },
+          {
+            "media_key": "3_2112068520091787264"
+          },
+          {
+            "media_key": "3_2112068520091762688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YugkZfqzsG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112068543089090815",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 158,
+          "like_count": 2404,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 809
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2115518646894436635",
+    "created_at": "2026-10-28T19:49:53.000Z",
+    "display_text_range": [
+      7,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T20:49:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115531521037926854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1479082118",
+          "start": 0,
+          "username": "3y4y7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115531521037926854",
+    "in_reply_to_user_id": "1479082118",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115518646894436635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3y4y7 老大我十一月去北京还有这个活动不"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2115518646894436635",
+        "created_at": "2026-10-28T19:49:53.000Z",
+        "display_text_range": [
+          7,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T20:49:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115531521037926854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1479082118",
+              "start": 0,
+              "username": "3y4y7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115531521037926854",
+        "in_reply_to_user_id": "1479082118",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115518646894436635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3y4y7 老大我十一月去北京还有这个活动不"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479082118",
+        "conversation_id": "2115518646894436635",
+        "created_at": "2026-10-28T18:58:44.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T19:58:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115518646894436635"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115518646894436635",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在北京的现在面基送盒普瑞出来玩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115531521037926854",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 159,
+          "like_count": 2421,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 853
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:20:10.000Z",
+        "description": "药物重度依赖💊/Dxm/普瑞/Bron在售/\n无特殊情况三天内发货/禁止使用任何含有化学物质添加剂进行虚假售货/-双相-重度抑郁-重焦-\n下单私信 价格公道telegram：@L4y87_qwe1频道下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "L4y87_qwe1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+OkpyfQRbKMcyN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+OkpyfQRbKMcyNTY1",
+                "start": 0,
+                "url": "https://t.co/mT9XV2BLAJ"
+              }
+            ]
+          }
+        },
+        "id": "1479082118",
+        "is_identity_verified": false,
+        "location": "我在地狱的尽头等着你",
+        "most_recent_tweet_id": "2115522017311252517",
+        "name": "下坠坠（普瑞在售）",
+        "pinned_tweet_id": "2112926625612648894",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479082118/1793075429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114937694560440321/ZVIzgasz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 152,
+          "like_count": 73,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 141
+        },
+        "url": "https://t.co/mT9XV2BLAJ",
+        "username": "3y4y7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

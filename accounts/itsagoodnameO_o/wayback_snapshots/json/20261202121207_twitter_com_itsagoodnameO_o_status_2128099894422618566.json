@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2128099894422618566",
+    "created_at": "2026-12-02T12:12:07.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128099894422618566"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1005933087472148480",
+          "start": 3,
+          "username": "gustabo_con_v"
+        },
+        {
+          "end": 31,
+          "id": "1633441512863289345",
+          "start": 19,
+          "username": "FunAIFinder"
+        }
+      ],
+      "urls": [
+        {
+          "description": "El GIF animado perfecto Cat meme Smoke Smoking para tu conversación Descubre y comparte los mejores GIF de Tenor.",
+          "display_url": "tenor.com/es-US/view/cat…",
+          "end": 78,
+          "expanded_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+          "images": [
+            {
+              "height": 267,
+              "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=orig",
+              "width": 498
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 55,
+          "status": 200,
+          "title": "Cat Meme Smoke Sticker - Cat meme Smoke Smoking - Descubre y comparte GIF",
+          "unwound_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+          "url": "https://t.co/4NH4xqWolP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128099894422618566",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127737701432455680",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gustabo_con_v: @FunAIFinder Toma amigo, todo tuyo \nhttps://t.co/4NH4xqWolP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2128099894422618566",
+        "created_at": "2026-12-02T12:12:07.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128099894422618566"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1005933087472148480",
+              "start": 3,
+              "username": "gustabo_con_v"
+            },
+            {
+              "end": 31,
+              "id": "1633441512863289345",
+              "start": 19,
+              "username": "FunAIFinder"
+            }
+          ],
+          "urls": [
+            {
+              "description": "El GIF animado perfecto Cat meme Smoke Smoking para tu conversación Descubre y comparte los mejores GIF de Tenor.",
+              "display_url": "tenor.com/es-US/view/cat…",
+              "end": 78,
+              "expanded_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+              "images": [
+                {
+                  "height": 267,
+                  "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=orig",
+                  "width": 498
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 55,
+              "status": 200,
+              "title": "Cat Meme Smoke Sticker - Cat meme Smoke Smoking - Descubre y comparte GIF",
+              "unwound_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+              "url": "https://t.co/4NH4xqWolP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128099894422618566",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127737701432455680",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gustabo_con_v: @FunAIFinder Toma amigo, todo tuyo \nhttps://t.co/4NH4xqWolP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1005933087472148480",
+        "conversation_id": "2127651121946890467",
+        "created_at": "2026-12-01T12:12:54.000Z",
+        "display_text_range": [
+          13,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127737701432455680"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1633441512863289345",
+              "start": 0,
+              "username": "FunAIFinder"
+            }
+          ],
+          "urls": [
+            {
+              "description": "El GIF animado perfecto Cat meme Smoke Smoking para tu conversación Descubre y comparte los mejores GIF de Tenor.",
+              "display_url": "tenor.com/es-US/view/cat…",
+              "end": 59,
+              "expanded_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+              "images": [
+                {
+                  "height": 267,
+                  "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=orig",
+                  "width": 498
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127737704179707904/UbYlRhMF?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 36,
+              "status": 200,
+              "title": "Cat Meme Smoke Sticker - Cat meme Smoke Smoking - Descubre y comparte GIF",
+              "unwound_url": "https://tenor.com/es-US/view/cat-meme-smoke-smoking-smoking-cigarette-smoking-a-cigarette-gif-17734163168883748814",
+              "url": "https://t.co/4NH4xqWolP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127737701432455680",
+        "in_reply_to_user_id": "1633441512863289345",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3312,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127651121946890467",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FunAIFinder Toma amigo, todo tuyo \nhttps://t.co/4NH4xqWolP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128099894422618566",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 166,
+          "like_count": 2451,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 918
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-10T22:01:52.000Z",
+        "description": "no me puedo levantar, el michi se acostó arriba mio       \na veces intento baitear pero no me sale\nsi, respondo todo con gif cual hay \n🇦🇷🧉🐈",
+        "id": "1005933087472148480",
+        "is_identity_verified": false,
+        "location": "Argentina",
+        "most_recent_tweet_id": "2128094545929736579",
+        "name": "🧉 .",
+        "pinned_tweet_id": "1738006181917216789",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1005933087472148480/1791592826",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1635649943128948736/1-Q2G3g6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 208,
+          "like_count": 122360,
+          "listed_count": 0,
+          "media_count": 1227,
+          "tweet_count": 6310
+        },
+        "url": "",
+        "username": "gustabo_con_v",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-08T12:16:38.000Z",
+        "description": "Funny AI videos & GIFs daily\nUnemployed coder | OCD perfectionist | Follow back\nGreat things start tiny",
+        "id": "1633441512863289345",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128099159429595616",
+        "name": "Breq",
+        "pinned_tweet_id": "2127651121946890467",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1633441512863289345/1793693118",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064985022831165440/9QwGGgbd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2995,
+          "following_count": 3700,
+          "like_count": 6131,
+          "listed_count": 1,
+          "media_count": 488,
+          "tweet_count": 3559
+        },
+        "url": "",
+        "username": "FunAIFinder",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

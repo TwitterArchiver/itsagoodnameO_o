@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114700389350256640"
+      ],
+      "media_source_tweet_id": [
+        "2114700396568740041"
+      ]
+    },
+    "author_id": "1653266334619402245",
+    "conversation_id": "2115534532988514674",
+    "created_at": "2026-10-28T20:01:52.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T21:01:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115534532988514674"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1871856668818227200",
+          "start": 3,
+          "username": "SEISEI_YUYU_EX"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YIPhlQ9DEw",
+          "end": 43,
+          "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+          "media_key": "3_2114700389350256640",
+          "start": 20,
+          "url": "https://t.co/YIPhlQ9DEw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115534532988514674",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2114700389350256640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 380
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114700396568740041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SEISEI_YUYU_EX: https://t.co/YIPhlQ9DEw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 256,
+        "media_key": "3_2114700389350256640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjszMmaMAA61g_.jpg",
+        "width": 197
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114700389350256640"
+          ],
+          "media_source_tweet_id": [
+            "2114700396568740041"
+          ]
+        },
+        "author_id": "1653266334619402245",
+        "conversation_id": "2115534532988514674",
+        "created_at": "2026-10-28T20:01:52.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115534532988514674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1871856668818227200",
+              "start": 3,
+              "username": "SEISEI_YUYU_EX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YIPhlQ9DEw",
+              "end": 43,
+              "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+              "media_key": "3_2114700389350256640",
+              "start": 20,
+              "url": "https://t.co/YIPhlQ9DEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115534532988514674",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114700389350256640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 380
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114700396568740041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SEISEI_YUYU_EX: https://t.co/YIPhlQ9DEw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114700389350256640"
+          ]
+        },
+        "author_id": "1871856668818227200",
+        "conversation_id": "2114700396568740041",
+        "created_at": "2026-10-26T12:47:18.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:47:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114700396568740041"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YIPhlQ9DEw",
+              "end": 23,
+              "expanded_url": "https://x.com/SEISEI_YUYU_EX/status/2114700396568740041/photo/1",
+              "media_key": "3_2114700389350256640",
+              "start": 0,
+              "url": "https://t.co/YIPhlQ9DEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114700396568740041",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2114700389350256640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 106,
+          "impression_count": 25790,
+          "like_count": 2829,
+          "quote_count": 12,
+          "reply_count": 7,
+          "retweet_count": 380
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YIPhlQ9DEw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115534532988514674",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 159,
+          "like_count": 2422,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 855
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T09:53:30.000Z",
+        "description": "不幸は止まない",
+        "id": "1871856668818227200",
+        "is_identity_verified": false,
+        "location": "ELYSIUM",
+        "most_recent_tweet_id": "2115105251728740680",
+        "name": "青々悠々",
+        "pinned_tweet_id": "2071602421760147494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871856668818227200/1742742017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048474911338037248/XNMIyi5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 579,
+          "like_count": 8821,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1295
+        },
+        "url": "",
+        "username": "SEISEI_YUYU_EX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

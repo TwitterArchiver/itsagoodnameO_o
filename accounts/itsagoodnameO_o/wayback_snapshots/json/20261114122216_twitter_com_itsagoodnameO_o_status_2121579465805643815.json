@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2121246704053948833",
+    "created_at": "2026-11-14T12:22:16.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:22:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121579465805643815"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121579465805643815",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121246704053948833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 你好萌呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 41024,
+        "height": 720,
+        "media_key": "13_2121246607513665538",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121246607513665538/img/oLkOIQsPiTxIVeey.jpg",
+        "public_metrics": {
+          "view_count": 25777
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/480x270/Q9RDLy8bJO8EU9Jb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/640x360/Pcdq4lk_WGgtlLbR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/vid/avc1/1280x720/94ohciHMg1fFEaE9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121246607513665538/pl/fVhiyW9elCDt3Evz.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 2765,
+        "media_key": "3_2121246689822642176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAuoCPaEAAro2J.jpg",
+        "width": 3687
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2121246704053948833",
+        "created_at": "2026-11-14T12:22:16.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:22:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121579465805643815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121579465805643815",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121246704053948833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 你好萌呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121246607513665538",
+            "3_2121246689822642176"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "conversation_id": "2121246704053948833",
+        "created_at": "2026-11-13T14:19:59.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:19:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121246704053948833"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 46,
+              "tag": "drugtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FZFzHSoCVz",
+              "end": 78,
+              "expanded_url": "https://x.com/hujisheng05/status/2121246704053948833/video/1",
+              "media_key": "13_2121246607513665538",
+              "start": 55,
+              "url": "https://t.co/FZFzHSoCVz"
+            },
+            {
+              "display_url": "pic.x.com/FZFzHSoCVz",
+              "end": 78,
+              "expanded_url": "https://x.com/hujisheng05/status/2121246704053948833/photo/2",
+              "media_key": "3_2121246689822642176",
+              "start": 55,
+              "url": "https://t.co/FZFzHSoCVz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121246704053948833",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121246607513665538"
+          },
+          {
+            "media_key": "3_2121246689822642176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 39051,
+          "like_count": 115,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "45mg1161。\n我吸这个1161咽不了口水，也说不了话，有没有人能告诉我这是正常的吗？\n#drugtwt https://t.co/FZFzHSoCVz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121579465805643815",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 165,
+          "like_count": 2438,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 890
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2121573223817228433",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2115415002366824954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1794480757",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 637,
+          "following_count": 397,
+          "like_count": 2056,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 540
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

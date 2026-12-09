@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127992510115090432",
+        "3_2127992510123487232",
+        "3_2127992510119387136"
+      ]
+    },
+    "author_id": "1653266334619402245",
+    "conversation_id": "2127992525243994325",
+    "created_at": "2026-12-02T05:05:28.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T06:05:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127992525243994325"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Nak5nlO7aV",
+          "end": 31,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/1",
+          "media_key": "3_2127992510115090432",
+          "start": 8,
+          "url": "https://t.co/Nak5nlO7aV"
+        },
+        {
+          "display_url": "pic.x.com/Nak5nlO7aV",
+          "end": 31,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/2",
+          "media_key": "3_2127992510123487232",
+          "start": 8,
+          "url": "https://t.co/Nak5nlO7aV"
+        },
+        {
+          "display_url": "pic.x.com/Nak5nlO7aV",
+          "end": 31,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/3",
+          "media_key": "3_2127992510119387136",
+          "start": 8,
+          "url": "https://t.co/Nak5nlO7aV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127992525243994325",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127992510115090432"
+      },
+      {
+        "media_key": "3_2127992510123487232"
+      },
+      {
+        "media_key": "3_2127992510119387136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "吾家有猫初长成 https://t.co/Nak5nlO7aV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2127992510115090432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgl6dIaEAA7CtW.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127992510123487232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgl6dKaMAANKf7.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127992510119387136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgl6dJboAAflla.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127992510115090432",
+            "3_2127992510123487232",
+            "3_2127992510119387136"
+          ]
+        },
+        "author_id": "1653266334619402245",
+        "conversation_id": "2127992525243994325",
+        "created_at": "2026-12-02T05:05:28.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:05:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127992525243994325"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Nak5nlO7aV",
+              "end": 31,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/1",
+              "media_key": "3_2127992510115090432",
+              "start": 8,
+              "url": "https://t.co/Nak5nlO7aV"
+            },
+            {
+              "display_url": "pic.x.com/Nak5nlO7aV",
+              "end": 31,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/2",
+              "media_key": "3_2127992510123487232",
+              "start": 8,
+              "url": "https://t.co/Nak5nlO7aV"
+            },
+            {
+              "display_url": "pic.x.com/Nak5nlO7aV",
+              "end": 31,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2127992525243994325/photo/3",
+              "media_key": "3_2127992510119387136",
+              "start": 8,
+              "url": "https://t.co/Nak5nlO7aV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127992525243994325",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127992510115090432"
+          },
+          {
+            "media_key": "3_2127992510123487232"
+          },
+          {
+            "media_key": "3_2127992510119387136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "吾家有猫初长成 https://t.co/Nak5nlO7aV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127992525243994325",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 166,
+          "like_count": 2451,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 917
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

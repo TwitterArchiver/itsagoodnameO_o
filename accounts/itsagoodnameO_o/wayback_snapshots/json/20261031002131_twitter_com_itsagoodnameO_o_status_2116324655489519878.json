@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2116115036406181933",
+    "created_at": "2026-10-31T00:21:31.000Z",
+    "display_text_range": [
+      17,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T01:21:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116324655489519878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1880947070837964800",
+          "start": 0,
+          "username": "Guillermin45548"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116324655489519878",
+    "in_reply_to_user_id": "1880947070837964800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116115036406181933",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Guillermin45548 数学的话一数那本很厚的真的挺好的。再刷往年的试卷和各身份联考题吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2116115036406181933",
+        "created_at": "2026-10-31T00:21:31.000Z",
+        "display_text_range": [
+          17,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T01:21:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116324655489519878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1880947070837964800",
+              "start": 0,
+              "username": "Guillermin45548"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116324655489519878",
+        "in_reply_to_user_id": "1880947070837964800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116115036406181933",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Guillermin45548 数学的话一数那本很厚的真的挺好的。再刷往年的试卷和各身份联考题吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1880947070837964800",
+        "conversation_id": "2116115036406181933",
+        "created_at": "2026-10-30T10:28:34.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:28:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116115036406181933"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116115036406181933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 30780,
+          "like_count": 102,
+          "quote_count": 0,
+          "reply_count": 122,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "想问一下，我是明年高考生，因为我是在家自学，没有老师统一复习什么的，平时有什么不懂的题一般都问豆包，最近想买一些题做，想问一下有推荐的习题吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116324655489519878",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 162,
+          "like_count": 2432,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T11:55:14.000Z",
+        "description": "07年中专不读生，辍学后无社交试图在网上找些存在感，日常记录碎碎念，大家的情绪垃圾桶，祝天天开心～",
+        "id": "1880947070837964800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116115036406181933",
+        "name": "瑶瑶睡不着💤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880947070837964800/1783694245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075590220117094400/Lvbru8uj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25348,
+          "following_count": 107,
+          "like_count": 1219,
+          "listed_count": 17,
+          "media_count": 618,
+          "tweet_count": 2395
+        },
+        "url": "",
+        "username": "Guillermin45548",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

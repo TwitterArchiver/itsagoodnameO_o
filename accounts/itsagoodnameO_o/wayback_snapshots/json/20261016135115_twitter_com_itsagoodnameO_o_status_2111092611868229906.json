@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2111092611868229906",
+    "created_at": "2026-10-16T13:51:15.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:51:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111092611868229906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1803762329169080320",
+          "start": 3,
+          "username": "SaikiiiiKusuooo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111092611868229906",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110987126670283228",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SaikiiiiKusuooo: 刺挠 心里有事 学历太低讲不出来"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2111092611868229906",
+        "created_at": "2026-10-16T13:51:15.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:51:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111092611868229906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1803762329169080320",
+              "start": 3,
+              "username": "SaikiiiiKusuooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111092611868229906",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110987126670283228",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SaikiiiiKusuooo: 刺挠 心里有事 学历太低讲不出来"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1803762329169080320",
+        "conversation_id": "2110987126670283228",
+        "created_at": "2026-10-16T06:52:05.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110987126670283228"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110987126670283228",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 23393,
+          "like_count": 658,
+          "quote_count": 20,
+          "reply_count": 89,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "刺挠 心里有事 学历太低讲不出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111092611868229906",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 158,
+          "like_count": 2404,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 805
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-20T12:10:36.000Z",
+        "description": "",
+        "id": "1803762329169080320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111017307162206343",
+        "name": "Kakaroo",
+        "pinned_tweet_id": "1949390169377005981",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069409788640075776/etJW2cFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 153,
+          "like_count": 11752,
+          "listed_count": 1,
+          "media_count": 444,
+          "tweet_count": 4997
+        },
+        "url": "",
+        "username": "SaikiiiiKusuooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

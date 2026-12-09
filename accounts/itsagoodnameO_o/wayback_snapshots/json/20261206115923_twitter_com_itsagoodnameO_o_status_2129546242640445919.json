@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2129466612558565424",
+    "created_at": "2026-12-06T11:59:23.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T12:59:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129546242640445919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1626271885217652736",
+          "start": 0,
+          "username": "LeOveRatioxxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129546242640445919",
+    "in_reply_to_user_id": "1626271885217652736",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129466612558565424",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeOveRatioxxx 我要笑死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2129466612558565424",
+        "created_at": "2026-12-06T11:59:23.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:59:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129546242640445919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1626271885217652736",
+              "start": 0,
+              "username": "LeOveRatioxxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129546242640445919",
+        "in_reply_to_user_id": "1626271885217652736",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129466612558565424",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeOveRatioxxx 我要笑死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1626271885217652736",
+        "conversation_id": "2129466612558565424",
+        "created_at": "2026-12-06T06:42:58.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:42:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129466612558565424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xrzqn7hxor9458…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/xrzqn7hxor94581/status/2122236147669811544",
+              "start": 32,
+              "url": "https://t.co/hMbcpXfqlu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129466612558565424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 124,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122236147669811544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个帖子踏马流量还在涨。这哥们真能忍住不开个premium吗。 https://t.co/hMbcpXfqlu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129546242640445919",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 170,
+          "like_count": 2437,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 921
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T17:27:03.000Z",
+        "description": "This dude is a Bayesian\n谢谢你跟我说的每一句话，夸赞也好骂我也罢，它们都是不错的免费语料，我说不定就用来发帖了^^\n00后 Generation.G entp 美西\n我怀疑，所以我存在\n你还有梦想吗？\n所以我们仍未知道生物学家是否还活着。\n也不知道亚特兰蒂斯基因是否导致了自闭症。\n我豪故我在。",
+        "id": "1626271885217652736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129529462438158779",
+        "name": "Sleeeeeeper",
+        "pinned_tweet_id": "2128671972532035704",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014788238230327296/-_axZ_pU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 388,
+          "like_count": 1516,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1501
+        },
+        "url": "",
+        "username": "LeOveRatioxxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

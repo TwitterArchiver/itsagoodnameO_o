@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2120872722876240056",
+    "created_at": "2026-11-12T13:33:55.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T14:33:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120872722876240056"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/spencerhakimia…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/spencerhakimian/status/2120656704392089812",
+          "start": 6,
+          "url": "https://t.co/ML7K5QV3rm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120872722876240056",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120656704392089812",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要笑死了 https://t.co/ML7K5QV3rm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2120872722876240056",
+        "created_at": "2026-11-12T13:33:55.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:33:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120872722876240056"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/spencerhakimia…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/spencerhakimian/status/2120656704392089812",
+              "start": 6,
+              "url": "https://t.co/ML7K5QV3rm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120872722876240056",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120656704392089812",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要笑死了 https://t.co/ML7K5QV3rm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1332477587399053313",
+        "conversation_id": "2120656704392089812",
+        "created_at": "2026-11-11T23:15:32.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:15:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120656704392089812"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/psbassguide/st…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/psbassguide/status/2120189048950051112",
+              "start": 34,
+              "url": "https://t.co/jSVItkRvAS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120656704392089812",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1251,
+          "impression_count": 1041489,
+          "like_count": 9271,
+          "quote_count": 70,
+          "reply_count": 402,
+          "retweet_count": 467
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120189048950051112",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Chinese twitter is fucking insane https://t.co/jSVItkRvAS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120872722876240056",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 163,
+          "like_count": 2430,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 879
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-28T00:13:14.000Z",
+        "description": "The Craziest Stories On The Internet, Every Day\nFounder Of Tolou Capital Management",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/spencerhakimia…",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/spencerhakimian1",
+                "start": 0,
+                "url": "https://t.co/PiAVyks2Ys"
+              }
+            ]
+          }
+        },
+        "id": "1332477587399053313",
+        "is_identity_verified": false,
+        "location": "New York, New York",
+        "most_recent_tweet_id": "2120866105875124714",
+        "name": "Spencer Hakimian",
+        "pinned_tweet_id": "2117040442202345695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1332477587399053313/1606523585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1710794919781031936/3Vvsb6QN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233494,
+          "following_count": 14,
+          "like_count": 845,
+          "listed_count": 2591,
+          "media_count": 22915,
+          "tweet_count": 194245
+        },
+        "url": "https://t.co/PiAVyks2Ys",
+        "username": "SpencerHakimian",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

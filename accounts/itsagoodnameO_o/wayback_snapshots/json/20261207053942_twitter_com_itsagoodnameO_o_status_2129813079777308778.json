@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2129275435444003083",
+    "created_at": "2026-12-07T05:39:42.000Z",
+    "display_text_range": [
+      27,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T06:39:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129813079777308778"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1626271885217652736",
+          "start": 0,
+          "username": "LeOveRatioxxx"
+        },
+        {
+          "end": 26,
+          "id": "1459461341534638080",
+          "start": 15,
+          "username": "Jellyonlyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129813079777308778",
+    "in_reply_to_user_id": "1626271885217652736",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129708876245369292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeOveRatioxxx @Jellyonlyy wtf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129708873712058368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4-79yawAAvRyF.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2129275435444003083",
+        "created_at": "2026-12-07T05:39:42.000Z",
+        "display_text_range": [
+          27,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T06:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129813079777308778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1626271885217652736",
+              "start": 0,
+              "username": "LeOveRatioxxx"
+            },
+            {
+              "end": 26,
+              "id": "1459461341534638080",
+              "start": 15,
+              "username": "Jellyonlyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129813079777308778",
+        "in_reply_to_user_id": "1626271885217652736",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129708876245369292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeOveRatioxxx @Jellyonlyy wtf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129708873712058368"
+          ]
+        },
+        "author_id": "1626271885217652736",
+        "conversation_id": "2129275435444003083",
+        "created_at": "2026-12-06T22:45:38.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T23:45:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129708876245369292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1459461341534638080",
+              "start": 0,
+              "username": "Jellyonlyy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u9s88vXcqD",
+              "end": 71,
+              "expanded_url": "https://x.com/LeOveRatioxxx/status/2129708876245369292/photo/1",
+              "media_key": "3_2129708873712058368",
+              "start": 48,
+              "url": "https://t.co/u9s88vXcqD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129708876245369292",
+        "in_reply_to_user_id": "1459461341534638080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129708873712058368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 128,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129275435444003083",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jellyonlyy 142确实牛逼啊，我数学经常考过全市前百高考实战都才133，你哪年的？ https://t.co/u9s88vXcqD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129813079777308778",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 169,
+          "like_count": 2442,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 925
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T17:27:03.000Z",
+        "description": "This dude is a Bayesian\n谢谢你跟我说的每一句话，夸赞也好骂我也罢，它们都是不错的免费语料，我说不定就用来发帖了^^\n00后 Generation.G entp 美西\n我怀疑，所以我存在\n你还有梦想吗？\n所以我们仍未知道生物学家是否还活着。\n也不知道亚特兰蒂斯基因是否导致了自闭症。\n我豪故我在。",
+        "id": "1626271885217652736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129802985127727217",
+        "name": "Sleeeeeeper",
+        "pinned_tweet_id": "2128671972532035704",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014788238230327296/-_axZ_pU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 388,
+          "like_count": 1621,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1588
+        },
+        "url": "",
+        "username": "LeOveRatioxxx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-13T10:01:21.000Z",
+        "description": "❤️💭",
+        "id": "1459461341534638080",
+        "is_identity_verified": false,
+        "location": "❌",
+        "most_recent_tweet_id": "2129808364788146264",
+        "name": "onlyy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1459461341534638080/1732633253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1760023846835630082/uX_Trvga_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4253,
+          "following_count": 158,
+          "like_count": 513,
+          "listed_count": 7,
+          "media_count": 24,
+          "tweet_count": 392
+        },
+        "url": "",
+        "username": "Jellyonlyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

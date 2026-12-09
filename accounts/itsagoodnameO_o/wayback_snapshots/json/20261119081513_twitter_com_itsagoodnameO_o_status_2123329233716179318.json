@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2123329233716179318",
+    "created_at": "2026-11-19T08:15:13.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:15:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123329233716179318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2039317124053905408",
+          "start": 3,
+          "username": "SenT0rii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123329233716179318",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 673
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122981648862155221",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SenT0rii: 一个星期流血，一个星期流水，一个星期流泪，只有一个星期是舒服日子，我的一个月就这么过去了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2123329233716179318",
+        "created_at": "2026-11-19T08:15:13.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:15:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123329233716179318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2039317124053905408",
+              "start": 3,
+              "username": "SenT0rii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123329233716179318",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 673
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122981648862155221",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SenT0rii: 一个星期流血，一个星期流水，一个星期流泪，只有一个星期是舒服日子，我的一个月就这么过去了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2039317124053905408",
+        "conversation_id": "2122981648862155221",
+        "created_at": "2026-11-18T09:14:02.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122981648862155221"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122981648862155221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 205,
+          "impression_count": 249318,
+          "like_count": 7625,
+          "quote_count": 82,
+          "reply_count": 95,
+          "retweet_count": 673
+        },
+        "reply_settings": "everyone",
+        "text": "一个星期流血，一个星期流水，一个星期流泪，只有一个星期是舒服日子，我的一个月就这么过去了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123329233716179318",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 304,
+          "following_count": 168,
+          "like_count": 2454,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 908
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T12:24:12.000Z",
+        "description": "喜欢喝酷儿苹果汁",
+        "id": "2039317124053905408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123309375695814676",
+        "name": "苹果",
+        "pinned_tweet_id": "2097215326555603086",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039317124053905408/1778886797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039318812080955392/rRXsfmY6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1710,
+          "following_count": 77,
+          "like_count": 6242,
+          "listed_count": 2,
+          "media_count": 80,
+          "tweet_count": 2175
+        },
+        "url": "",
+        "username": "SenT0rii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2121458715249582482",
+    "created_at": "2026-11-14T04:22:27.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:22:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121458715249582482"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tkqtkfll2/stat…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/tkqtkfll2/status/2121214523331989556",
+          "start": 6,
+          "url": "https://t.co/tWGzGR7EM7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121458715249582482",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121214523331989556",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "韩国人nb https://t.co/tWGzGR7EM7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2121458715249582482",
+        "created_at": "2026-11-14T04:22:27.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121458715249582482"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tkqtkfll2/stat…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/tkqtkfll2/status/2121214523331989556",
+              "start": 6,
+              "url": "https://t.co/tWGzGR7EM7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121458715249582482",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121214523331989556",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "韩国人nb https://t.co/tWGzGR7EM7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993918200325787651",
+        "conversation_id": "2121214523331989556",
+        "created_at": "2026-11-13T12:12:07.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121214523331989556"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ongchaldeongsa…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/ongchaldeongsak/status/2120872702936555885",
+              "start": 18,
+              "url": "https://t.co/26PLfDoagH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121214523331989556",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 163,
+          "impression_count": 65483,
+          "like_count": 5463,
+          "quote_count": 18,
+          "reply_count": 6,
+          "retweet_count": 559
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120872702936555885",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "구멍이란 구멍은 다 썼네 장하다 https://t.co/26PLfDoagH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121458715249582482",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 165,
+          "like_count": 2434,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 887
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-27T05:42:06.000Z",
+        "description": "@다른얘기좀해요\n맨날 뭐 박겟다고만하지마시고",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/tkqtkfll2",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/tkqtkfll2",
+                "start": 0,
+                "url": "https://t.co/xVXtXMjStn"
+              }
+            ]
+          }
+        },
+        "id": "1993918200325787651",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121441149269508199",
+        "name": "삽살이(대물)",
+        "pinned_tweet_id": "2115116908341334400",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107722189801914368/iKWnpEmc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1042,
+          "following_count": 117,
+          "like_count": 8214,
+          "listed_count": 0,
+          "media_count": 222,
+          "tweet_count": 3604
+        },
+        "url": "https://t.co/xVXtXMjStn",
+        "username": "tkqtkfll2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

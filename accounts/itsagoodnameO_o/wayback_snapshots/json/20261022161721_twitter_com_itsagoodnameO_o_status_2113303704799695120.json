@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113303684922888192",
+        "3_2113303684922896384",
+        "3_2113303684939665413"
+      ]
+    },
+    "author_id": "1653266334619402245",
+    "conversation_id": "2113303704799695120",
+    "created_at": "2026-10-22T16:17:21.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:17:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113303704799695120"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JxReqXOxjw",
+          "end": 48,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+          "media_key": "3_2113303684922888192",
+          "start": 25,
+          "url": "https://t.co/JxReqXOxjw"
+        },
+        {
+          "display_url": "pic.x.com/JxReqXOxjw",
+          "end": 48,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+          "media_key": "3_2113303684922896384",
+          "start": 25,
+          "url": "https://t.co/JxReqXOxjw"
+        },
+        {
+          "display_url": "pic.x.com/JxReqXOxjw",
+          "end": 48,
+          "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+          "media_key": "3_2113303684939665413",
+          "start": 25,
+          "url": "https://t.co/JxReqXOxjw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113303704799695120",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113303684922888192"
+      },
+      {
+        "media_key": "3_2113303684922896384"
+      },
+      {
+        "media_key": "3_2113303684939665413"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我喜欢这首歌，所以买了票去看yoyi的live。 https://t.co/JxReqXOxjw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113303684922888192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP2gTJaUAAVDXy.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113303684922896384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP2gTJacAAb2eG.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113303684939665413",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP2gTNaUAUdKNh.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113303684922888192",
+            "3_2113303684922896384",
+            "3_2113303684939665413"
+          ]
+        },
+        "author_id": "1653266334619402245",
+        "conversation_id": "2113303704799695120",
+        "created_at": "2026-10-22T16:17:21.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:17:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113303704799695120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JxReqXOxjw",
+              "end": 48,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+              "media_key": "3_2113303684922888192",
+              "start": 25,
+              "url": "https://t.co/JxReqXOxjw"
+            },
+            {
+              "display_url": "pic.x.com/JxReqXOxjw",
+              "end": 48,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+              "media_key": "3_2113303684922896384",
+              "start": 25,
+              "url": "https://t.co/JxReqXOxjw"
+            },
+            {
+              "display_url": "pic.x.com/JxReqXOxjw",
+              "end": 48,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2113303704799695120/photo/1",
+              "media_key": "3_2113303684939665413",
+              "start": 25,
+              "url": "https://t.co/JxReqXOxjw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113303704799695120",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113303684922888192"
+          },
+          {
+            "media_key": "3_2113303684922896384"
+          },
+          {
+            "media_key": "3_2113303684939665413"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我喜欢这首歌，所以买了票去看yoyi的live。 https://t.co/JxReqXOxjw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113303704799695120",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 156,
+          "like_count": 2408,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 814
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

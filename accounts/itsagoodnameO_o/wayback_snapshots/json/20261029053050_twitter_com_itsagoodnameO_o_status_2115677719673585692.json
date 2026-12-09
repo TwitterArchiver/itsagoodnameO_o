@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2115677719673585692",
+    "created_at": "2026-10-29T05:30:50.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T06:30:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115677719673585692"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1479082118",
+          "start": 3,
+          "username": "3y4y7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115677719673585692",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115631174970425379",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3y4y7: ⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2115677719673585692",
+        "created_at": "2026-10-29T05:30:50.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T06:30:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115677719673585692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1479082118",
+              "start": 3,
+              "username": "3y4y7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115677719673585692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115631174970425379",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3y4y7: ⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479082118",
+        "conversation_id": "2115631174970425379",
+        "created_at": "2026-10-29T02:25:53.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115631174970425379"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115631174970425379",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 261,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "⚠️由于一个人忙不过来了，💗招收代理💗（需交代理费）目前利润在四位数左右 想要赚个买衣服钱买手机钱的可以私信我 代理费：4️⃣0️⃣0️⃣⚠️\n-转发此帖并评论随机抽取一位送Dxm-"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115677719673585692",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 158,
+          "like_count": 2424,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 859
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:20:10.000Z",
+        "description": "药物重度依赖💊/Dxm/普瑞/Bron在售/\n无特殊情况三天内发货/禁止使用任何含有化学物质添加剂进行虚假售货/-双相-重度抑郁-重焦-\n下单私信 价格公道telegram：@L4y87_qwe1频道下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "L4y87_qwe1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+OkpyfQRbKMcyN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+OkpyfQRbKMcyNTY1",
+                "start": 0,
+                "url": "https://t.co/mT9XV2BLAJ"
+              }
+            ]
+          }
+        },
+        "id": "1479082118",
+        "is_identity_verified": false,
+        "location": "我在地狱的尽头等着你",
+        "most_recent_tweet_id": "2115631174970425379",
+        "name": "下坠坠（普瑞在售）",
+        "pinned_tweet_id": "2115518646894436635",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479082118/1793075429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114937694560440321/ZVIzgasz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 360,
+          "following_count": 154,
+          "like_count": 75,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 144
+        },
+        "url": "https://t.co/mT9XV2BLAJ",
+        "username": "3y4y7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

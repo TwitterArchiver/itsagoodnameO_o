@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2121943169327866088",
+    "created_at": "2026-11-15T12:30:15.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T13:30:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121943864500166850"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121943864500166850",
+    "in_reply_to_user_id": "1653266334619402245",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121943169327866088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的刘海永远剪不齐。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121943147727175680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKoDOHaQAAmvO-.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121943147722985472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKoDOGaUAAYw41.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121943147722997760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKoDOGagAAP5z8.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2121943169327866088",
+        "created_at": "2026-11-15T12:30:15.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:30:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121943864500166850"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121943864500166850",
+        "in_reply_to_user_id": "1653266334619402245",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121943169327866088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的刘海永远剪不齐。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121943147727175680",
+            "3_2121943147722985472",
+            "3_2121943147722997760"
+          ]
+        },
+        "author_id": "1653266334619402245",
+        "conversation_id": "2121943169327866088",
+        "created_at": "2026-11-15T12:27:30.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:27:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121943169327866088"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/swD18ixPUj",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2121943169327866088/photo/1",
+              "media_key": "3_2121943147727175680",
+              "start": 0,
+              "url": "https://t.co/swD18ixPUj"
+            },
+            {
+              "display_url": "pic.x.com/swD18ixPUj",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2121943169327866088/photo/2",
+              "media_key": "3_2121943147722985472",
+              "start": 0,
+              "url": "https://t.co/swD18ixPUj"
+            },
+            {
+              "display_url": "pic.x.com/swD18ixPUj",
+              "end": 23,
+              "expanded_url": "https://x.com/itsagoodnameO_o/status/2121943169327866088/photo/3",
+              "media_key": "3_2121943147722997760",
+              "start": 0,
+              "url": "https://t.co/swD18ixPUj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121943169327866088",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121943147727175680"
+          },
+          {
+            "media_key": "3_2121943147722985472"
+          },
+          {
+            "media_key": "3_2121943147722997760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/swD18ixPUj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜欢迎互fo呀｜不接线下｜不线下找人玩",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121943864500166850",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120903627846082560/xpuXo8uJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 165,
+          "like_count": 2444,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 895
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

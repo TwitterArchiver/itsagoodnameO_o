@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2115411041484181887",
+    "created_at": "2026-10-28T11:51:09.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T12:51:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115411041484181887"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/arabellaruxy0s…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/arabellaruxy0s/status/2115089485805617449",
+          "start": 10,
+          "url": "https://t.co/0lvldUaFdb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115411041484181887",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115089485805617449",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哦不我马上就21了 https://t.co/0lvldUaFdb"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2115411041484181887",
+        "created_at": "2026-10-28T11:51:09.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T12:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115411041484181887"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/arabellaruxy0s…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/arabellaruxy0s/status/2115089485805617449",
+              "start": 10,
+              "url": "https://t.co/0lvldUaFdb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115411041484181887",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115089485805617449",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦不我马上就21了 https://t.co/0lvldUaFdb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111299148704366592",
+        "conversation_id": "2115089485805617449",
+        "created_at": "2026-10-27T14:33:24.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:33:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115089485805617449"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115089485805617449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 25680,
+          "like_count": 609,
+          "quote_count": 18,
+          "reply_count": 74,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "你还觉得21岁很小吗？劳荣枝21岁已经开始杀人了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115411041484181887",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115407892287541248/GWBNzTeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 157,
+          "like_count": 2416,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 845
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T03:34:46.000Z",
+        "description": "社交孤儿 不约 不聊骚 不卡泡 不拍照",
+        "id": "2111299148704366592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115397290072420648",
+        "name": "布洛芬",
+        "pinned_tweet_id": "2111462418761326928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111299148704366592/1792724899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111299975623913472/smHlVODI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 232,
+          "following_count": 222,
+          "like_count": 1866,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 532
+        },
+        "url": "",
+        "username": "ArabellaRuxy0s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

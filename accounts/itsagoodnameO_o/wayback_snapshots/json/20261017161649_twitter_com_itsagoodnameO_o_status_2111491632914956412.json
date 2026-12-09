@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1653266334619402245",
+    "conversation_id": "2111285068618686743",
+    "created_at": "2026-10-17T16:16:49.000Z",
+    "display_text_range": [
+      29,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:16:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111491632914956412"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "135149705",
+          "start": 0,
+          "username": "kikuriMarcille"
+        },
+        {
+          "end": 28,
+          "id": "1144858959808827393",
+          "start": 16,
+          "username": "Sylpheed870"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111491632914956412",
+    "in_reply_to_user_id": "135149705",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111342911061442723",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kikuriMarcille @Sylpheed870 那路吼多"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1942,
+        "media_key": "3_2111342904891596800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUz_L4Ua4AAy01F.jpg",
+        "width": 1704
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653266334619402245",
+        "conversation_id": "2111285068618686743",
+        "created_at": "2026-10-17T16:16:49.000Z",
+        "display_text_range": [
+          29,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:16:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111491632914956412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "135149705",
+              "start": 0,
+              "username": "kikuriMarcille"
+            },
+            {
+              "end": 28,
+              "id": "1144858959808827393",
+              "start": 16,
+              "username": "Sylpheed870"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111491632914956412",
+        "in_reply_to_user_id": "135149705",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111342911061442723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kikuriMarcille @Sylpheed870 那路吼多"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111342904891596800"
+          ]
+        },
+        "author_id": "135149705",
+        "conversation_id": "2111285068618686743",
+        "created_at": "2026-10-17T06:25:51.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:25:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111342911061442723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1144858959808827393",
+              "start": 0,
+              "username": "Sylpheed870"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YDHOYYUdVZ",
+              "end": 49,
+              "expanded_url": "https://x.com/kikuriMarcille/status/2111342911061442723/photo/1",
+              "media_key": "3_2111342904891596800",
+              "start": 26,
+              "url": "https://t.co/YDHOYYUdVZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111342911061442723",
+        "in_reply_to_user_id": "1144858959808827393",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111342904891596800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 294,
+          "impression_count": 772637,
+          "like_count": 1647,
+          "quote_count": 20,
+          "reply_count": 29,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111285068618686743",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sylpheed870 こうやったらわかります？ https://t.co/YDHOYYUdVZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T05:13:29.000Z",
+        "description": "生理心理女｜06大学 软件工程在读｜心境情感障碍｜od戒割戒酒抽烟｜深圳&佛山｜不敢找你讲话但是想你找我讲话｜不接半绿非绿｜无门槛但是打钱给我我会非常开心(^^)",
+        "id": "1653266334619402245",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111491632914956412",
+        "name": "我的路径有中文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653266334619402245/1782654874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099424592356048897/F8mHp1Nz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 158,
+          "like_count": 2405,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 807
+        },
+        "url": "",
+        "username": "itsagoodnameO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-20T13:34:50.000Z",
+        "description": "#ガルクラ #ぼざろ #葬送のフリーレン #僕ヤバ #無職転生 #薬屋のひとりごと #ダンジョン飯 #よふかしのうた #チェンソーマン #呪術廻戦 #鬼滅の刃 #推しの子 #DrSTONE #ゾン100 #リコリコ　趣味絵描きだけどAI転載禁止🈲",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "ガルクラ"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "ぼざろ"
+              },
+              {
+                "end": 20,
+                "start": 11,
+                "tag": "葬送のフリーレン"
+              },
+              {
+                "end": 25,
+                "start": 21,
+                "tag": "僕ヤバ"
+              },
+              {
+                "end": 31,
+                "start": 26,
+                "tag": "無職転生"
+              },
+              {
+                "end": 41,
+                "start": 32,
+                "tag": "薬屋のひとりごと"
+              },
+              {
+                "end": 49,
+                "start": 42,
+                "tag": "ダンジョン飯"
+              },
+              {
+                "end": 58,
+                "start": 50,
+                "tag": "よふかしのうた"
+              },
+              {
+                "end": 67,
+                "start": 59,
+                "tag": "チェンソーマン"
+              },
+              {
+                "end": 73,
+                "start": 68,
+                "tag": "呪術廻戦"
+              },
+              {
+                "end": 79,
+                "start": 74,
+                "tag": "鬼滅の刃"
+              },
+              {
+                "end": 85,
+                "start": 80,
+                "tag": "推しの子"
+              },
+              {
+                "end": 94,
+                "start": 86,
+                "tag": "DrSTONE"
+              },
+              {
+                "end": 101,
+                "start": 95,
+                "tag": "ゾン100"
+              },
+              {
+                "end": 107,
+                "start": 102,
+                "tag": "リコリコ"
+              }
+            ]
+          }
+        },
+        "id": "135149705",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111359841537237279",
+        "name": "廣井マルシル",
+        "pinned_tweet_id": "1850495085332648255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/135149705/1711728356",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1833821379243974656/wY5Rf7TB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 948,
+          "like_count": 35519,
+          "listed_count": 3,
+          "media_count": 146,
+          "tweet_count": 2210
+        },
+        "url": "",
+        "username": "kikuriMarcille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-29T06:43:41.000Z",
+        "description": "①痛車:ﾗ!ｻ💮→ｳﾏ娘ｳﾝｽ🐎、ｱｽﾞﾚﾝ🐰🐾→ｳﾏ娘🐎?\n②車:RX-8→R34V2Nùr,ha11s→現GDB S203,ha36s\n③ｱｽﾞﾚﾝ(ｻﾓｱ鯖)大日本帝国海軍(335544367)司令\n④他趣味:一眼ﾚﾌｶﾒﾗ、ｹﾞｰﾑ（ｳﾏ娘、ﾄﾘｯｶﾙ等）\n⑤三重→愛知→北海道\n⑥趣味:カメラ、格闘技",
+        "id": "1144858959808827393",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111415584672112693",
+        "name": "シルフィード",
+        "pinned_tweet_id": "2108518659761275162",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144858959808827393/1692274596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099082417021812736/-e47alCl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6218,
+          "following_count": 6192,
+          "like_count": 51554,
+          "listed_count": 26,
+          "media_count": 7440,
+          "tweet_count": 59633
+        },
+        "url": "",
+        "username": "Sylpheed870",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
